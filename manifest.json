@@ -1,0 +1,12 @@
+{
+  "display_name": "真人节奏 · 延迟回复",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "custom",
+  "version": "1.0.0",
+  "homePage": "",
+  "auto_update": false
+}
